@@ -4,7 +4,7 @@
   "description": "This project is my  final project for my computer science degree",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon index.js"
+    "start": "node init && nodemon index.js"
   },
   "repository": {
     "type": "git",
